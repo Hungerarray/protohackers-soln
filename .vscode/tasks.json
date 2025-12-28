@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "zig build test",
+            "type": "shell",
+            "command": "zig test ${file} --test-no-exec -fllvm -femit-bin=${workspaceFolder}/zig-out/bin/debug_test",
+            "group": {
+                "kind": "build",
+                "isDefault": true,
+            },
+            "problemMatcher": ["$zig"]
+        }
+    ]
+}
