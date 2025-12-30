@@ -10,6 +10,16 @@
                 "isDefault": true,
             },
             "problemMatcher": ["$zig"]
+        },
+        {
+            "label": "zig build current file",
+            "type": "shell",
+            "command": "zig build-exe ${file} -fllvm -femit-bin=${workspaceFolder}/zig-out/bin/debug_current",
+            "group": {
+                "kind": "build",
+                "isDefault": true,
+            },
+            "problemMatcher": ["$zig"]
         }
     ]
 }

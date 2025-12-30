@@ -8,10 +8,12 @@
             "type": "lldb-dap",
             "request": "launch",
             "name": "Debug",
-            "program": "${workspaceRoot}/challenge-6",
+            "program": "${workspaceFolder}/zig-out/bin/debug_current",
             "args": [],
             "env": [],
-            "cwd": "${workspaceRoot}"
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "zig build current file",
+            "console": "internalConsole"
         },
         {
             "name": "Debug current test",
